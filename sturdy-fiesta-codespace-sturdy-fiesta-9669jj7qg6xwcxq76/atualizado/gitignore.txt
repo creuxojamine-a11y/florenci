@@ -1,0 +1,40 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+
+# Editor/system noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local archives/backups
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Runtime outputs
+output/**
+!output/.gitkeep
+
+# Local env files
+.env
+**/.env
+
+# Python tooling
+.ruff_cache/
+.coverage
+htmlcov/

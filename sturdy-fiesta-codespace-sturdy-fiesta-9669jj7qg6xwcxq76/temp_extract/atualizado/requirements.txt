@@ -1,0 +1,2 @@
+# Este projeto não depende de Python para execução.
+# As dependências do frontend estão em package.json.

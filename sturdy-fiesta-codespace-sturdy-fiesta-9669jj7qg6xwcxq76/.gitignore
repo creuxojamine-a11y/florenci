@@ -1,0 +1,11 @@
+node_modules/
+dist/
+server/dist/
+server/node_modules/
+atualizado/node_modules/
+atualizado/dist/
+.vscode/
+.env
+*.log
+*.tsbuildinfo
+coverage/
